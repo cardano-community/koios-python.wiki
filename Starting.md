@@ -1,7 +1,53 @@
 ### Usage
+To go into this section you need to install koios-python library how you can see in Installation section.
+
 Import to your python file this library:
     
 ```python
 import koios_python
 ```
 
+### Example
+In this example we will get and print the parameters of epoch 370:
+
+First we have to create a python file for our test, in this easy example we will use nano editor:
+
+```shell
+nano test.py
+
+```
+
+Now just copy & paste this code:
+
+```python
+#!/usr/bin/env python
+
+import pprint # We recommend use pprint library to print your outputs
+import koios_python as kp # We need to install and import koios_python library. That kp alias it is useful to be ready for new OOP version
+
+
+# Get info of current epoch 370:
+pprint.pp(koios_python.get_epoch_info(370))
+
+```
+Save the file with "Crt + o and" exit nano "Crt + x" and then you can run test.py:
+
+```shell
+python3 test.py
+```
+
+You will get this Output, where you can read all parameters of epoch 370:
+```shell
+[{'epoch_no': 370,
+  'out_sum': '48419024475787171',
+  'fees': '152910650102',
+  'tx_count': 457656,
+  'blk_count': 21169,
+  'start_time': 1666043091,
+  'end_time': 1666475091,
+  'first_block_time': 1666043308,
+  'last_block_time': 1666474990,
+  'active_stake': '25170337993638844',
+  'total_rewards': '13183440432221',
+  'avg_blk_reward': '622771054'}]
+```
