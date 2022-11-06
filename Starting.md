@@ -7,6 +7,7 @@ Import to your python file this library:
 import koios_python
 ```
 
+
 ### Simplest Example
 In this example we will get and print the parameters of epoch 370:
 
@@ -51,6 +52,7 @@ You will get this Output, where you can read all parameters of epoch 370:
   'total_rewards': '13183440432221',
   'avg_blk_reward': '622771054'}]
 ```
+
 
 ### More examples
 You can run more examples uncomment the line you want to try of this python file:
