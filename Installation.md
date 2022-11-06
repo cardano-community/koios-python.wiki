@@ -1,8 +1,9 @@
-# Welcome to the koios-python wiki!
+## Welcome to the koios-python wiki!
 
-Required Python Modules
---------------
+### Required Python Modules
+
 * https://pypi.python.org/pypi/requests
+
 
 ### Installation
 ```python
