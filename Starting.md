@@ -7,7 +7,7 @@ Import to your python file this library:
 import koios_python
 ```
 
-### Example
+### Simplest Example
 In this example we will get and print the parameters of epoch 370:
 
 First we have to create a python file for our test, in this easy example we will use nano editor:
@@ -51,3 +51,8 @@ You will get this Output, where you can read all parameters of epoch 370:
   'total_rewards': '13183440432221',
   'avg_blk_reward': '622771054'}]
 ```
+
+### More examples
+You can run more examples uncomment the line you want to try of this python file:
+
+- [tests.py](https://github.com/cardano-community/koios-python/blob/main/tests.py)
