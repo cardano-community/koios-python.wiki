@@ -1,5 +1,5 @@
 ### Usage
-To go into this section you need to install koios-python library how you can see in Installation section.
+To go into this section you need to install koios-python library how you can see in [Installation](https://github.com/cardano-community/koios-python/wiki/Installation) section.
 
 Import to your python file this library:
     
