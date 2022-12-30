@@ -30,7 +30,7 @@ import koios_python
 kp = koios_python.URLs() # We need to create an instance of the class URLs. Here is where you can add Testnet or your custom endpoint
 
 # Get info of current epoch 370:
-pprint.pp(koios_python.get_epoch_info(370))
+pprint.pp(kp.get_epoch_info(370))
 
 ```
 Save the file with "Crt + o and" exit nano "Crt + x" and then you can run test.py:
