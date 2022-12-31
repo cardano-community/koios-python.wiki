@@ -12,7 +12,7 @@ kp = koios_python.URLs() # We need to create an instance of the class URLs. Here
 kp.get_tip()
 ```
 Output:
-```
+```shell
 [{'hash': '748cbd952c188aa8ff7690193432c72f9729fc7373981699bfdf288d449b41d3',
   'epoch_no': 384,
   'abs_slot': 80880713,
@@ -31,7 +31,7 @@ kp = koios_python.URLs() # We need to create an instance of the class URLs. Here
 kp.get_genesis()
 ```
 Output:
-```
+```shell
 [{'networkmagic': '764824073',
   'networkid': 'Mainnet',
   'activeslotcoeff': '0.05',
@@ -58,7 +58,7 @@ kp = koios_python.URLs() # We need to create an instance of the class URLs. Here
 kp.get_totals(373)
 ```
 Output:
-```
+```shell
 [{'epoch_no': 373,
   'circulation': '33400935206112250',
   'treasury': '1084442000419800',
