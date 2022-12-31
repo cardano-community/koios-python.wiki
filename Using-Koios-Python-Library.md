@@ -11,7 +11,8 @@ kp = koios_python.URLs()
 kp_custom = koios_python.URLs(url="https://koios-otg.tosidrop.io/api/v0/", network='mainnet')
 ```
 
-## Network
+# Network
+## Query Chain Tip
 Get the tip info about the latest block seen by chain:
 ```python
 import koios-python
