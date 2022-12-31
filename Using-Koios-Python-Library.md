@@ -2,7 +2,7 @@
 You can use different instances in the same program, so you can balance the load or run concurrent queries:
 
 ```python
-import koios-python
+import koios_python
 
 # Default Koios Endpoint
 kp = koios_python.URLs()
@@ -15,7 +15,7 @@ kp_custom = koios_python.URLs(url="https://koios-otg.tosidrop.io/api/v0/", netwo
 ## Query Chain Tip
 Get the tip info about the latest block seen by chain:
 ```python
-import koios-python
+import koios_python
 import pprint
 
 # Default Koios Endpoint
@@ -35,7 +35,7 @@ Output:
 ## Genesis Info
 Get the Genesis parameters used to start specific era on chain:
 ```python
-import koios-python
+import koios_python
 import pprint
 
 # Default Koios Endpoint
@@ -63,7 +63,7 @@ Output:
 Get the circulating utxo, treasury, rewards, supply and reserves in lovelace for specified epoch, all epochs if empty.
 
 ```python
-import koios-python
+import koios_python
 import pprint
 
 # Default Koios Endpoint
@@ -85,7 +85,7 @@ Output:
 ## Epoch Information 
 Get the epoch information, all epochs if no epoch specified
 ```python
-import koios-python
+import koios_python
 import pprint
 
 # Default Koios Endpoint
@@ -113,7 +113,7 @@ Output:
 ## Epoch's Protocol Parameters
 Get the protocol parameters for specific epoch, returns information about all epochs if no epoch specified
 ```python
-import koios-python
+import koios_python
 import pprint
 
 # Default Koios Endpoint
@@ -168,7 +168,7 @@ Output:
 ## Epoch's Block Protocols
 Get the information about block protocol distribution in epoch
 ```python
-import koios-python
+import koios_python
 import pprint
 
 # Default Koios Endpoint
