@@ -16,11 +16,12 @@ kp_custom = koios_python.URLs(url="https://koios-otg.tosidrop.io/api/v0/", netwo
 Get the tip info about the latest block seen by chain:
 ```python
 import koios-python
+import pprint
 
 # Default Koios Endpoint
 kp = koios_python.URLs() # We need to create an instance of the class URLs. Here is where you can add Testnet or your custom endpoint
 
-kp.get_tip()
+pprint.pp(kp.get_tip())
 ```
 Output:
 ```shell
@@ -35,11 +36,12 @@ Output:
 Get the Genesis parameters used to start specific era on chain:
 ```python
 import koios-python
+import pprint
 
 # Default Koios Endpoint
 kp = koios_python.URLs() # We need to create an instance of the class URLs. Here is where you can add Testnet or your custom endpoint
 
-kp.get_genesis()
+pprint.pp(kp.get_genesis())
 ```
 Output:
 ```shell
@@ -62,11 +64,12 @@ Get the circulating utxo, treasury, rewards, supply and reserves in lovelace for
 
 ```python
 import koios-python
+import pprint
 
 # Default Koios Endpoint
 kp = koios_python.URLs() # We need to create an instance of the class URLs. Here is where you can add Testnet or your custom endpoint
 
-kp.get_totals(373)
+pprint.pp(kp.get_totals(373))
 ```
 Output:
 ```shell
@@ -83,12 +86,13 @@ Output:
 Get the epoch information, all epochs if no epoch specified
 ```python
 import koios-python
+import pprint
 
 # Default Koios Endpoint
 kp = koios_python.URLs() # We need to create an instance of the class URLs.
 
 # With this query will show info from epoch 380
-kp.get_epoch_info(380)
+pprint.pp(kp.get_epoch_info(380))
 ```
 Output:
 ```shell
@@ -110,12 +114,13 @@ Output:
 Get the protocol parameters for specific epoch, returns information about all epochs if no epoch specified
 ```python
 import koios-python
+import pprint
 
 # Default Koios Endpoint
 kp = koios_python.URLs() # We need to create an instance of the class URLs.
 
 # With this query will show params of the epoch 380
-kp.get_epoch_params(380)
+pprint.pp(kp.get_epoch_params(380))
 ````
 
 Output:
@@ -158,4 +163,23 @@ Output:
   'collateral_percent': 150,
   'max_collateral_inputs': 3,
   'coins_per_utxo_size': '4310'}]
+````
+
+## Epoch's Block Protocols
+Get the information about block protocol distribution in epoch
+```python
+import koios-python
+import pprint
+
+# Default Koios Endpoint
+kp = koios_python.URLs() # We need to create an instance of the class URLs.
+
+# With this query will show block distribution in the epoch 380
+pprint.pp(kp.get_epoch_block_protocols(380))
+````
+
+Output:
+```shell
+[{'proto_major': 7, 'proto_minor': 0, 'blocks': 8930},
+ {'proto_major': 8, 'proto_minor': 0, 'blocks': 12340}]
 ````
