@@ -1,4 +1,4 @@
-## Welcome to the koios-python wiki!
+## Welcome to the Koios Python Wiki!
 
 ### Required Python Modules
 
@@ -7,12 +7,12 @@
 
 ### Installation
 ```python
-pip install koios_python
+pip install koios-python
 ```
     
 ### Upgrade to the last Version
 ```python
-pip install --upgrade koios_python
+pip install --upgrade koios-python
 ```
     
 
