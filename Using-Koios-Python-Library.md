@@ -77,3 +77,85 @@ Output:
   'supply': '35101471140918966',
   'reserves': '9898528859081034'}]
 ``` 
+
+# Epoch
+## Epoch Information 
+Get the epoch information, all epochs if no epoch specified
+```python
+import koios-python
+
+# Default Koios Endpoint
+kp = koios_python.URLs() # We need to create an instance of the class URLs.
+
+# With this query will show info from epoch 380
+kp.get_epoch_info(380)
+```
+Output:
+```shell
+[{'epoch_no': 373,
+  'out_sum': '49607548350874704',
+  'fees': '132833713956',
+  'tx_count': 417375,
+  'blk_count': 21094,
+  'start_time': 1667339091,
+  'end_time': 1667771091,
+  'first_block_time': 1667339091,
+  'last_block_time': 1667771060,
+  'active_stake': '25090663550263367',
+  'total_rewards': '13000498017753',
+  'avg_blk_reward': '616312602'}]
+``` 
+
+## Epoch's Protocol Parameters
+Get the protocol parameters for specific epoch, returns information about all epochs if no epoch specified
+```python
+import koios-python
+
+# Default Koios Endpoint
+kp = koios_python.URLs() # We need to create an instance of the class URLs.
+
+# With this query will show params of the epoch 380
+kp.get_epoch_params(380)
+````
+
+Output:
+```shell
+[{'epoch_no': 380,
+  'min_fee_a': 44,
+  'min_fee_b': 155381,
+  'max_block_size': 90112,
+  'max_tx_size': 16384,
+  'max_bh_size': 1100,
+  'key_deposit': '2000000',
+  'pool_deposit': '500000000',
+  'max_epoch': 18,
+  'optimal_pool_count': 500,
+  'influence': 0.3,
+  'monetary_expand_rate': 0.003,
+  'treasury_growth_rate': 0.2,
+  'decentralisation': 0,
+  'extra_entropy': None,
+  'protocol_major': 7,
+  'protocol_minor': 0,
+  'min_utxo_value': '4310',
+  'min_pool_cost': '340000000',
+  'nonce': '3950677ef48bb212ad335f253ad1998be4e9fe4ae2a26d402607850461398125',
+  'block_hash': '50a41a4841185a4f01def36c35f565ee2e1c27ee0e3ddb56885c244e49b24bf4',
+  'cost_models': '{"PlutusV1": {"bData-cpu-arguments": 1000, '
+                 '"iData-cpu-arguments": 1000, "trace-cpu-arguments": 212342, '
+                .
+                .   # Output cutted
+                .
+                '"remainderInteger-cpu-arguments-model-arguments-intercept": '
+                 '453240}}',
+  'price_mem': 0.0577,
+  'price_step': 7.21e-05,
+  'max_tx_ex_mem': 14000000,
+  'max_tx_ex_steps': 10000000000,
+  'max_block_ex_mem': 62000000,
+  'max_block_ex_steps': 40000000000,
+  'max_val_size': 5000,
+  'collateral_percent': 150,
+  'max_collateral_inputs': 3,
+  'coins_per_utxo_size': '4310'}]
+````
