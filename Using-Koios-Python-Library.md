@@ -1,5 +1,15 @@
 # Features
+You can use different instances in the same program, so you can balance the load or run concurrent queries:
 
+```python
+import koios-python
+
+# Default Koios Endpoint
+kp = koios_python.URLs()
+
+# Custom Koios Endpoint
+kp_custom = koios_python.URLs(url="https://koios-otg.tosidrop.io/api/v0/", network='mainnet')
+```
 
 ## Network
 Get the tip info about the latest block seen by chain:
