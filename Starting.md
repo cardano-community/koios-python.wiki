@@ -56,7 +56,9 @@ You will get this Output, where you can read all parameters of epoch 370:
 ```
 
 ### Pagination
-In this library We are handling Pagination with Content-Range as a parameter in the function, so You can manage in your program pagination selecting the range you want or reading all records using a loop. 
+In this library We are handling Pagination with Content-Range as a parameter in the function, so You can manage in your program pagination selecting the range you want or reading all records using a loop.
+
+**Important:** each page has a maximum of 1000 records, so if you select a bigger range, you will get fist 1000 records.
 
 Here We show you an example:
 
