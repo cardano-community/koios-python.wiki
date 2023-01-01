@@ -55,6 +55,21 @@ You will get this Output, where you can read all parameters of epoch 370:
   'avg_blk_reward': '622771054'}]
 ```
 
+### Pagination
+In this library We are handling Pagination with Content-Range as a parameter in the function, so You can manage in your program pagination selecting the range you want or reading all records using a loop. 
+
+Here We show you an example:
+
+```python
+#!/usr/bin/env python
+
+import pprint # We recommend use pprint library to print your outputs
+import koios_python
+
+# Get the Pool List from the record 2001 to 3000
+pprint.pp(kp.get_pool_list("2001-3000"))
+
+```
 
 ### More examples
 You can run more examples uncomment the line you want to try of this python file:
