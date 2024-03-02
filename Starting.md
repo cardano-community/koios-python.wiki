@@ -21,13 +21,16 @@ nano test.py
 Now just copy & paste this code:
 
 ```python
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 import pprint # We recommend use pprint library to print your outputs
 import koios_python
 
 # Default Koios Endpoint
 kp = koios_python.URLs() # We need to create an instance of the class URLs. Here is where you can add Testnet or your custom endpoint
+
+# If you want to use Koios API with a Bearer Token you must use:
+#kp = koios_python.URLs(bearer='YOUR_BEARER_TOKEN')
 
 # Get info of current epoch 370:
 pprint.pp(kp.get_epoch_info(370))
